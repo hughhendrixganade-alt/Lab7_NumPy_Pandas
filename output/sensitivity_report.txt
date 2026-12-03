@@ -1,0 +1,36 @@
+SECOM STATISTICAL ROBUSTNESS AND SENSITIVITY REPORT
+Student: Ganade (TUPM-26-3607)
+Random Seed: 263607 | Seed Digit: 7
+Selected Features: Feature_182, Feature_454, Feature_410, Feature_139, Feature_140
+Bootstrap Repetitions: 270
+Largest Change in Mean Difference: Feature_139, absolute change 0.74204
+Features with Changed Difference Sign: None
+Features with Changed Ranking: None
+Features whose CI zero-exclusion status changed: None
+Reproducibility Verified: True
+
+FEATURE RESULTS (Fail - Pass)
+Feature_182
+  Available-case: difference -0.52276, bootstrap mean -0.52222, 95% CI [-1.17256, 0.111565], rank 3
+  Median-imputed: difference -0.522319, bootstrap mean -0.492618, 95% CI [-1.09373, 0.0901746], rank 3
+Feature_454
+  Available-case: difference -0.409628, bootstrap mean -0.411309, 95% CI [-0.853798, 0.0274753], rank 4
+  Median-imputed: difference -0.409296, bootstrap mean -0.417879, 95% CI [-0.849453, 0.010316], rank 4
+Feature_410
+  Available-case: difference 0.252514, bootstrap mean 0.247257, 95% CI [-0.198215, 0.648402], rank 5
+  Median-imputed: difference 0.249094, bootstrap mean 0.241894, 95% CI [-0.140338, 0.589155], rank 5
+Feature_139
+  Available-case: difference -5.03586, bootstrap mean -3.86189, 95% CI [-53.6515, 46.9067], rank 2
+  Median-imputed: difference -4.29382, bootstrap mean -4.91819, 95% CI [-56.1385, 48.9759], rank 2
+Feature_140
+  Available-case: difference -27.6084, bootstrap mean -28.7084, 95% CI [-55.2422, -6.89977], rank 1
+  Median-imputed: difference -27.3434, bootstrap mean -27.3156, 95% CI [-61.47, -6.78937], rank 1
+
+INTERPRETATION
+- 0 of 5 features changed difference direction between strategies.
+- 0 of 5 features changed rank.
+- 95% CI excluded zero for 1 features (available-case) and 1 features (median-imputed).
+- A CI that includes zero means the direction of the difference is uncertain; it does not prove the groups are equal.
+- Median imputation can pull group means together or shift them, and can understate uncertainty. The bootstrap here treats imputed values as observed and does not recompute the median in each resample.
+- Raw-unit rankings depend on feature scale and do not indicate feature importance.
+- These are descriptive results, with no multiple-comparison adjustment. They do not establish causes of failure.
